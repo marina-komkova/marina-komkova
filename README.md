@@ -1,14 +1,12 @@
 # Марина Комкова
 
-Аналитик данных. Работаю с SQL, Python (pandas), статистикой и дашбордами. Интересуюсь тем, как языковые модели помогают в аналитике.
+Аналитик данных. Работаю с SQL, Python (pandas), статистикой и дашбордами: от сырых данных до проверки гипотез, модели и дашборда.
 
-## Собственные проекты
+## Собственный проект
 
 | Проект | Что сделано | Инструменты |
 |---|---|---|
 | [Жара и скорая помощь Нью-Йорка](https://github.com/marina-komkova/heat-ems-nyc) | 16 млн вызовов скорой и погода: на сколько жара увеличивает нагрузку и сколько бригад добавить. Проверка гипотез с доверительными интервалами, прогноз на завтра, [дашборд](https://heat-ems-nyc.streamlit.app) с еженедельным автообновлением | Python, pandas, statsmodels, LightGBM, SHAP, Streamlit, GitHub Actions |
-| [ИИ-агент: подборка объявлений из Telegram](https://github.com/marina-komkova/tg-digest-agent) | Каждое утро читает Telegram-группу с объявлениями, отбирает подходящие по критериям с проверкой фото и присылает подборку | Python, Telethon, Claude Code |
-| [Перевод экрана iPhone](https://github.com/marina-komkova/iphone-translate-shortcuts) | Перевод одной кнопкой: скриншот, распознавание текста, перевод и очистка через языковую модель | Python, Gemini API, промпты |
 
 ## Учебные проекты Яндекс Практикума
 
@@ -24,9 +22,11 @@
 
 ## Другое
 
+- [Подборка объявлений из Telegram](https://github.com/marina-komkova/tg-digest-agent) — ежедневный отбор объявлений по критериям (Python, Telethon)
+- [Перевод экрана iPhone](https://github.com/marina-komkova/iphone-translate-shortcuts) — перевод одной кнопкой через Быстрые команды iOS
 - [Самоучитель игры на укулеле](https://github.com/marina-komkova/ukulele) — уроки в браузере с проверкой аккордов через микрофон
 - [Sprout](https://github.com/marina-komkova/sprout-focus) — Android-приложение против прокрастинации
 
 ## Навыки
 
-SQL (CTE, оконные функции), PostgreSQL, ClickHouse · Python, pandas, scikit-learn · статистика, проверка гипотез · Streamlit, DataLens · Airflow, PySpark · Gemini API, Claude Code
+SQL (CTE, оконные функции), PostgreSQL, ClickHouse · Python, pandas, scikit-learn · статистика, проверка гипотез · Streamlit, DataLens · Airflow, PySpark
