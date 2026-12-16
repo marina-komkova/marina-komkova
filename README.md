@@ -6,7 +6,6 @@
 
 | Проект | Что сделано | Инструменты |
 |---|---|---|
-| [Жара и скорая помощь Нью-Йорка](https://github.com/marina-komkova/heat-ems-nyc) | 16 млн вызовов скорой и погода: на сколько жара увеличивает нагрузку и сколько бригад добавить. Проверка гипотез с доверительными интервалами, прогноз на завтра, [дашборд](https://heat-ems-nyc.streamlit.app) с еженедельным автообновлением | Python, pandas, statsmodels, LightGBM, SHAP, Streamlit, GitHub Actions |
 | [Отток клиентов банка](https://github.com/marina-komkova/da-portfolio/tree/main/bank-churn) | Модель находит 82 % уходящих клиентов (ROC-AUC 0.95), ежедневный конвейер прогнозов в ClickHouse, [дашборд](https://datalens.yandex/va0jnvtwmja4e) | scikit-learn, PySpark, Airflow, ClickHouse, DataLens |
 | [Яндекс Книги в ClickHouse](https://github.com/marina-komkova/da-portfolio/tree/main/yandex-books-clickhouse) | 11 ad hoc-вопросов продакт-менеджера, проверка гипотез про платформы и обновления | SQL (ClickHouse) |
 | [Продуктовые метрики доставки еды](https://github.com/marina-komkova/da-portfolio/tree/main/product-analytics-dashboard) | DAU, конверсия, удержание, LTV ресторанов, [дашборд](https://datalens.yandex/1fw4wty8do7yl?tab=mW) | SQL (PostgreSQL), DataLens |
@@ -17,6 +16,7 @@
 
 ## Другое
 
+- [Жара и скорая помощь Нью-Йорка](https://github.com/marina-komkova/heat-ems-nyc) — 16 млн вызовов скорой и погода, прогноз нагрузки и [дашборд](https://heat-ems-nyc.streamlit.app); сделан вместе с ИИ-ассистентом Claude
 - [Подборка объявлений из Telegram](https://github.com/marina-komkova/tg-digest-agent) — ежедневный отбор объявлений по критериям (Python, Telethon)
 - [Перевод экрана iPhone](https://github.com/marina-komkova/iphone-translate-shortcuts) — перевод одной кнопкой через Быстрые команды iOS
 - [Самоучитель игры на укулеле](https://github.com/marina-komkova/ukulele) — уроки в браузере с проверкой аккордов через микрофон
@@ -24,4 +24,4 @@
 
 ## Навыки
 
-SQL (CTE, оконные функции), PostgreSQL, ClickHouse · Python, pandas, scikit-learn · статистика, проверка гипотез · Streamlit, DataLens · Airflow, PySpark
+SQL (CTE, оконные функции), PostgreSQL, ClickHouse · Python, pandas, scikit-learn · статистика, проверка гипотез · DataLens · Airflow, PySpark
