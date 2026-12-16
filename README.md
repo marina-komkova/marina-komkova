@@ -2,23 +2,18 @@
 
 Аналитик данных. Работаю с SQL, Python (pandas), статистикой и дашбордами: от сырых данных до проверки гипотез, модели и дашборда.
 
-## Собственный проект
+## Проекты
 
 | Проект | Что сделано | Инструменты |
 |---|---|---|
 | [Жара и скорая помощь Нью-Йорка](https://github.com/marina-komkova/heat-ems-nyc) | 16 млн вызовов скорой и погода: на сколько жара увеличивает нагрузку и сколько бригад добавить. Проверка гипотез с доверительными интервалами, прогноз на завтра, [дашборд](https://heat-ems-nyc.streamlit.app) с еженедельным автообновлением | Python, pandas, statsmodels, LightGBM, SHAP, Streamlit, GitHub Actions |
-
-## Учебные проекты Яндекс Практикума
-
-Курс «Аналитик данных расширенный», все проекты — в репозитории [da-portfolio](https://github.com/marina-komkova/da-portfolio).
-
-| Проект | Что сделано | Инструменты |
-|---|---|---|
-| [Отток клиентов банка](https://github.com/marina-komkova/da-portfolio/tree/main/bank-churn) (диплом) | Модель находит 82 % уходящих клиентов (ROC-AUC 0.95), ежедневный конвейер прогнозов в ClickHouse, [дашборд](https://datalens.yandex/va0jnvtwmja4e) | scikit-learn, PySpark, Airflow, ClickHouse, DataLens |
+| [Отток клиентов банка](https://github.com/marina-komkova/da-portfolio/tree/main/bank-churn) | Модель находит 82 % уходящих клиентов (ROC-AUC 0.95), ежедневный конвейер прогнозов в ClickHouse, [дашборд](https://datalens.yandex/va0jnvtwmja4e) | scikit-learn, PySpark, Airflow, ClickHouse, DataLens |
 | [Яндекс Книги в ClickHouse](https://github.com/marina-komkova/da-portfolio/tree/main/yandex-books-clickhouse) | 11 ad hoc-вопросов продакт-менеджера, проверка гипотез про платформы и обновления | SQL (ClickHouse) |
 | [Продуктовые метрики доставки еды](https://github.com/marina-komkova/da-portfolio/tree/main/product-analytics-dashboard) | DAU, конверсия, удержание, LTV ресторанов, [дашборд](https://datalens.yandex/1fw4wty8do7yl?tab=mW) | SQL (PostgreSQL), DataLens |
 | [Отток клиентов фитнес-центров](https://github.com/marina-komkova/da-portfolio/tree/main/gym-churn) | Прогноз оттока и сегментация клиентов | scikit-learn, pandas |
 | [Рынок общепита Москвы](https://github.com/marina-komkova/da-portfolio/tree/main/moscow-restaurants) | Исследовательский анализ категорий, цен, рейтингов и географии | pandas, seaborn |
+
+Проекты по SQL, статистике и машинному обучению собраны в репозитории [da-portfolio](https://github.com/marina-komkova/da-portfolio).
 
 ## Другое
 
