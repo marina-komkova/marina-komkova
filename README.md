@@ -9,7 +9,6 @@
 | [Доноры крови DonorSearch](https://github.com/marina-komkova/donorsearch) | SQL-анализ базы на 266 тыс. пользователей: 16 % доноров сдают два и более компонента крови и дают 54 % донаций, рекомендации по удержанию, [дашборд](https://marina-komkova.github.io/donorsearch/) | SQL (PostgreSQL), Metabase, Python |
 | [Отток клиентов банка](https://github.com/marina-komkova/da-portfolio/tree/main/bank-churn) | Модель находит 82 % уходящих клиентов (ROC-AUC 0.95), ежедневный конвейер прогнозов в ClickHouse, дашборд | scikit-learn, PySpark, Airflow, ClickHouse, DataLens |
 | [Яндекс Книги в ClickHouse](https://github.com/marina-komkova/da-portfolio/tree/main/yandex-books-clickhouse) | 11 ad hoc-вопросов продакт-менеджера, проверка гипотез про платформы и обновления | SQL (ClickHouse) |
-| [Продуктовые метрики доставки еды](https://github.com/marina-komkova/da-portfolio/tree/main/product-analytics-dashboard) | DAU, конверсия, удержание, LTV ресторанов, дашборд | SQL (PostgreSQL), DataLens |
 | [Отток клиентов фитнес-центров](https://github.com/marina-komkova/da-portfolio/tree/main/gym-churn) | Прогноз оттока и сегментация клиентов | scikit-learn, pandas |
 | [Рынок общепита Москвы](https://github.com/marina-komkova/da-portfolio/tree/main/moscow-restaurants) | Исследовательский анализ категорий, цен, рейтингов и географии | pandas, seaborn |
 
